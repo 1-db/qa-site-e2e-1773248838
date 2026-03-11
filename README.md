@@ -1,2 +1,3 @@
-# qa-site-e2e-1773248838
-QA Site — built with 1DB
+# 1DB Prompt Test
+
+Build a Next.js website for QA Site. Include a lead capture form and use production-quality styling.
